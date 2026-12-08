@@ -1,14 +1,14 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #415035;
-    margin: 0;  
+    background-color: #445A45;
+    margin: 0;
 }
 
 .site-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #415035;
+    background-color: #445A45;
     color: #ffffff;
 }
 
@@ -21,15 +21,39 @@ body {
 .site-nav {
     display: flex;
     justify-content: center;
-    gap: 1rem;
-    background-color: #1b2b02;
-    text-align: center;
-    list-style: none;
-    padding: 0;
-    margin: 0;
+    align-items: center;
+    background-color: #314332;
+    gap: 20px;
+    height: 40px;
 }
-.site-nav h3{
+
+.site-nav a {
     color: #ffffff;
     text-decoration: none;
     padding: 0;
+    display: flex;
+    font-size: 15px;
+    line-height: 1.5;
+}
+footer {
+    background-color: #314332;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 10%;
+    font-family: sans-serif;
+}
+.footer-links p .footer-rechts p{
+    margin: 5px 0;
+    font-size: 14px;
+}
+.footer-rechts {
+    text-align: center;
+}
+.footer-rechts h3{
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: normal;
+    font-size: 20px;
 }
